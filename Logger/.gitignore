@@ -1,0 +1,12 @@
+/release
+/debug
+/Makefile.Debug
+/Makefile.Release
+/Makefile
+*.user
+/glog.vcxproj.user
+/glog.vcxproj
+/glog.vcxproj.filters
+/glog.qtvscr
+/x64
+*.o
